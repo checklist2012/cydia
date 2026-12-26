@@ -16,6 +16,7 @@ Description: Soundcloak client for jailbroken iOS 9.0+ (arm64)
 Author: sqmrak, checklist2012
 License: GPL-3.0-only
 Name: chistocloud (arm64)
+Depiction: https://checklist2012.github.io/cydia/depictions/chistocloud/index.html
 
 Package: ru.checklist2012.chistocloud.armv7
 Version: 1.16.1
@@ -35,6 +36,7 @@ Description: Soundcloak client for jailbroken iOS 5.0+ (armv7)
 Author: sqmrak, checklist2012
 License: GPL-3.0-only
 Name: chistocloud (armv7)
+Depiction: https://checklist2012.github.io/cydia/depictions/chistocloud/index.html
 
 Package: ru.checklist2012.chistonet
 Version: 1.06
@@ -54,6 +56,7 @@ Description: web browser with an own webkit engine for jailbroken iOS 7 and late
 Author: sqmrak
 License: GPL-3.0-only
 Name: chistonet (arm64)
+Depiction: https://checklist2012.github.io/cydia/depictions/chistonet/index.html
 
 Package: ru.checklist2012.chistonet.armv7
 Version: 1.06
@@ -73,4 +76,5 @@ Description: web browser with an own webkit engine for jailbroken iOS 5 to 10, 3
 Author: sqmrak
 License: GPL-3.0-only
 Name: chistonet (armv7)
+Depiction: https://checklist2012.github.io/cydia/depictions/chistonet/index.html
 
