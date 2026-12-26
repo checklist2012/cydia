@@ -82,6 +82,17 @@ def main():
         if not stanza:
             continue
         package = fields(stanza)["Package"]
+
+        if package in (
+            "ru.checklist2012.chistonet",
+            "ru.checklist2012.chistonet.armv7",
+        ):
+            stanza = re.sub(
+                r"(?m)^Author:.*$",
+                "Author: sqmrak, checklist2012",
+                stanza
+            )
+
         if package in DEP:
             stanza = re.sub(r"(?m)^Depiction:.*\n?(?:[ \t].*\n?)*", "", stanza).rstrip()
             stanza += "\nDepiction: " + DEP[package]

@@ -53,7 +53,7 @@ SHA256: edaa3442e80ac79f9ddaf88a480d708ec977dacac63fc5746ab334892fcf1cad
 Section: Networking
 Priority: optional
 Description: web browser with an own webkit engine for jailbroken iOS 7 and later, 64-bit devices (arm64)
-Author: sqmrak
+Author: sqmrak, checklist2012
 License: GPL-3.0-only
 Name: chistonet (arm64)
 Depiction: https://checklist2012.github.io/cydia/depictions/chistonet/index.html
@@ -73,7 +73,7 @@ SHA256: 69f1e17c273b5e4452101186ee57cb05c676d2ca4f4c3bf7b3e328f59e33d3eb
 Section: Networking
 Priority: optional
 Description: web browser with an own webkit engine for jailbroken iOS 5 to 10, 32-bit devices and 64-bit ones up to iOS 10 (armv7)
-Author: sqmrak
+Author: sqmrak, checklist2012
 License: GPL-3.0-only
 Name: chistonet (armv7)
 Depiction: https://checklist2012.github.io/cydia/depictions/chistonet/index.html
