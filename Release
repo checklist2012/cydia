@@ -5,7 +5,7 @@ Codename: stable
 Architectures: iphoneos-arm
 Components: main
 Description: Packages for legacy iOS devices
-Date: Sat, 26 Dec 2026 17:35:30 GMT
+Date: Sat, 26 Dec 2026 17:53:07 GMT
 MD5Sum:
  e7bebe850f5f7b360198956e0ca675ed 1972 Packages
  dd84aae4005deffe9eef847ffe03c61a 784 Packages.gz
