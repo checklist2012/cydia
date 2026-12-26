@@ -1,7 +1,7 @@
 Package: com.sqmrak.rewind
 Name: Rewind
 Version: 1.4.0-stable
-Architecture: all
+Architecture: iphoneos-arm
 Description: YouTube Music client for jailbroken iOS 5-16 (armv7 + arm64)
 Maintainer: sqmrak
 Author: sqmrak
@@ -20,7 +20,7 @@ MD5sum: ac4fec8f42d57fe254d50650133e54dc
 Package: com.senko.daemon
 Name: Senko
 Version: 4.6.0-stable
-Architecture: all
+Architecture: iphoneos-arm
 Description: VLESS and AmneziaWG client for jailbroken iOS 4.3-16 (armv7 + arm64 + arm64e)
 Maintainer: sqmrak
 Author: sqmrak
@@ -35,7 +35,7 @@ MD5sum: 547d3eebc00765157e7ec27fa606992f
 Package: com.shiro.daemon
 Name: Shiro
 Version: 1.4.0-stable
-Architecture: all
+Architecture: iphoneos-arm
 Description: Cloudflare WARP client for jailbroken iOS 5 and later
 Maintainer: sqmrak
 Author: sqmrak
@@ -50,7 +50,7 @@ MD5sum: 4623ba03469ab6b193f696b9e3a52358
 Package: ru.checklist2012.chistocloud
 Name: chistocloud
 Version: 1.1.8
-Architecture: all
+Architecture: iphoneos-arm
 Description: Soundcloak client for jailbroken iOS 5+ (armv7 + arm64)
 Maintainer: sqmrak
 Author: sqmrak
@@ -66,7 +66,7 @@ MD5sum: bd29eae52da74db1399c6a4853f4ef44
 Package: ru.checklist2012.chistomuza
 Name: chistomuza
 Version: 1.4.0-stable
-Architecture: all
+Architecture: iphoneos-arm
 Description: YouTube Music client for jailbroken iOS 5-16 (armv7 + arm64)
 Maintainer: sqmrak
 Author: sqmrak
@@ -86,7 +86,7 @@ MD5sum: 3f5ea8995f0f3d378652fd479ec1f163
 Package: ru.checklist2012.chistomuza
 Name: chistomuza
 Version: 1.4.0-stable
-Architecture: all
+Architecture: iphoneos-arm
 Description: YouTube Music client for jailbroken iOS 5-16 (armv7 + arm64)
 Maintainer: sqmrak
 Author: sqmrak
@@ -110,7 +110,7 @@ Depends: firmware (>= 9.0)
 Conflicts: ru.checklist2012.chistonet.armv7, com.sqmrak.yozora, com.sqmrak.yozora.armv7
 Replaces: ru.checklist2012.chistonet.armv7, com.sqmrak.yozora, com.sqmrak.yozora.armv7
 Version: 2.6.0-stable
-Architecture: all
+Architecture: iphoneos-arm
 Maintainer: sqmrak
 Author: sqmrak
 Section: Networking
@@ -129,7 +129,7 @@ Depends: firmware (>= 5.0), firmware (<< 11.0)
 Conflicts: ru.checklist2012.chistonet, com.sqmrak.yozora, com.sqmrak.yozora.armv7
 Replaces: ru.checklist2012.chistonet, com.sqmrak.yozora, com.sqmrak.yozora.armv7
 Version: 2.6.0-stable
-Architecture: all
+Architecture: iphoneos-arm
 Maintainer: sqmrak
 Author: sqmrak
 Section: Networking

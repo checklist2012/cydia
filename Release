@@ -6,6 +6,6 @@ Architectures: iphoneos-arm
 Components: main
 Description: Packages for legacy iOS devices
 SHA256:
- 345117783de02a15b35bad96f46494915c5f703ec3a2f48a7d6a8af8dd32b146 Packages
- 64b191ed4f006e4aa9f01557e68be8ed304ecac5a681629937a95cd76bf24c72 Packages.gz
- 08a269c6be3ea69e1251c2399b7556f40ada06d7fe8242191edc6ea2ba6bf0bc Packages.bz2
+ d41105ef02c8ae0fab48a607b8e3e631648d12193a19229a5e386233b2346236 Packages
+ c8da22e18fbaba7b399b316769db4228c888fb3630590dba18d154839f18a854 Packages.gz
+ 4eb4e84a55a1c26dd68f10223f31bbbee6da09b4e9b0183a654b0e3aafce8131 Packages.bz2
