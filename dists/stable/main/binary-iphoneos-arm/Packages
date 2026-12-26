@@ -1,16 +1,55 @@
 Package: ru.checklist2012.chistocloud
-Name: chistocloud
-Version: 1.1.8
-Architecture: iphoneos-arm
-Description: Soundcloak client for jailbroken iOS 5+ (armv7 + arm64)
+Version: 1.16
+Architecture: all
 Maintainer: sqmrak
-Author: sqmrak, checklist2012
+Depends: firmware (>= 5.0)
+Filename: debs/chistocloud-v1.16.deb
+Size: 6153518
+MD5sum: 9d271c9ff5c811ec7c1da94fd8d58c49
+SHA1: b66e0d7d6c697974218e96fca53ae3c91417f0e9
+SHA256: 2c1932c63afe9ae2737c2b4f5f58fdefe8947a86e9766f0d7a0eef466834e12b
 Section: Multimedia
 Priority: optional
+Description: Soundcloak client for jailbroken iOS 5+ (armv7 + arm64)
+Author: sqmrak, checklist2012
 License: GPL-3.0-only
-Depends: firmware (>= 5.0)
-Filename: debs/chistocloud-v1.1.8.deb
-Size: 6145974
-SHA256: d1acf3c399cfde6aec18321620a7fd2e920bc9b80902f38927bd386f13c46d46
-MD5sum: c3f2971c8fa2a03e4591f0459b627f40
+Name: chistocloud
+
+Package: ru.checklist2012.chistonet
+Version: 1.05
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 9.0)
+Conflicts: ru.checklist2012.chistonet.armv7, com.sqmrak.yozora, com.sqmrak.yozora.armv7
+Replaces: ru.checklist2012.chistonet.armv7, com.sqmrak.yozora, com.sqmrak.yozora.armv7
+Filename: debs/Chistonet-v1.05-arm64.deb
+Size: 62189472
+MD5sum: 9c548c6b070c9d426114d6f84e939128
+SHA1: 3c3e0ab99640b34bd5f105c8c995ecf3e4046b7b
+SHA256: 31785bf4957a9d1afdfe839052c56e3bcc4f7938c85f55d88f95440b7fd93fa3
+Section: Networking
+Priority: optional
+Description: web browser with an own webkit engine for jailbroken iOS 7 and later, 64-bit devices (arm64)
+Author: sqmrak
+License: GPL-3.0-only
+Name: chistonet (arm64)
+
+Package: ru.checklist2012.chistonet.armv7
+Version: 1.05
+Architecture: all
+Maintainer: sqmrak
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Conflicts: ru.checklist2012.chistonet, com.sqmrak.yozora, com.sqmrak.yozora.armv7
+Replaces: ru.checklist2012.chistonet, com.sqmrak.yozora, com.sqmrak.yozora.armv7
+Filename: debs/Chistonet-v1.05-armv7.deb
+Size: 57341840
+MD5sum: 279ec3170ce1855f0c1236ad5b636170
+SHA1: 942d364d1550eae3b115e2b082b73ed1bdf8e7be
+SHA256: 2b6d260db7d72f79e65a0c3fb54f0a5ae692149f9f0eb75cfa039fc940c4b26a
+Section: Networking
+Priority: optional
+Description: web browser with an own webkit engine for jailbroken iOS 5 to 10, 32-bit devices and 64-bit ones up to iOS 10 (armv7)
+Author: sqmrak
+License: GPL-3.0-only
+Name: chistonet (armv7)
 

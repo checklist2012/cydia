@@ -5,16 +5,16 @@ Codename: stable
 Architectures: iphoneos-arm
 Components: main
 Description: Packages for legacy iOS devices
-Date: Sat, 26 Dec 2026 14:06:08 GMT
+Date: Sat, 26 Dec 2026 17:35:30 GMT
 MD5Sum:
- ec1e2f92ae985c1d47cb43975f9eb950 507 Packages
- 5d8c7d85d6175e57bfb955d7f519c0b6 381 Packages.gz
- b6d4a467298407b24b003f5e3667cfcc 416 Packages.bz2
+ e7bebe850f5f7b360198956e0ca675ed 1972 Packages
+ dd84aae4005deffe9eef847ffe03c61a 784 Packages.gz
+ b029321f3858a168a195058c73f24946 907 Packages.bz2
 SHA1:
- 054559a0908746bcc7477c11c2354a1eacdd67bf 507 Packages
- b0e20a3ba8b0b1f4888e9793498e4fdc0c29eb20 381 Packages.gz
- 5111fb781157bcf5e7b291f404d38fe2862b8109 416 Packages.bz2
+ e4613c4b9df5b6ab0578a064dc9073eebe9dbfdf 1972 Packages
+ 42dd3da2e82c2d328f1631cace52932f3ac014e2 784 Packages.gz
+ 5cc2ffe7b443652bbe1478f2aa455c41bed258e2 907 Packages.bz2
 SHA256:
- e15601b431306a85bd0b1fea7fd90342cff916a6225fddc56a89ec73b12ffb06 507 Packages
- cc024a187ca4dbda03e7bb06c577541b8f254464fa6489828bc3f0df53827e0f 381 Packages.gz
- 2837dc804ad6e464e50bc1f095eb2707ed8780f0f1728b34ac29090b46350c59 416 Packages.bz2
+ 0f0f293ce28b3cb2a18120832109b3cc737038a8b36ca6735a7293cfe15b6c0a 1972 Packages
+ 967a14854e199a0a627aa7857b12005937a293592d645b7eccd2a77f299c5c4a 784 Packages.gz
+ 01e9c3b3c688bbf351d1f0a2d16742684ab967f433821df1e001b0957a5b2cd3 907 Packages.bz2
