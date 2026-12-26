@@ -1,6 +1,6 @@
 Package: ru.checklist2012.chistocloud
 Name: chistocloud
-Version: 1.1.8
+Version: 1.1.9
 Architecture: iphoneos-arm
 Description: Soundcloak client for jailbroken iOS 5+ (armv7 + arm64)
 Maintainer: sqmrak
@@ -9,8 +9,8 @@ Section: Multimedia
 Priority: optional
 License: GPL-3.0-only
 Depends: firmware (>= 5.0)
-Filename: debs/chistocloud-v1.1.8.deb
-Size: 6145974
-SHA256: d1acf3c399cfde6aec18321620a7fd2e920bc9b80902f38927bd386f13c46d46
-MD5sum: c3f2971c8fa2a03e4591f0459b627f40
+Filename: debs/chistocloud-v1.1.9.deb
+Size: 6143720
+SHA256: c97575b7bdaefd9695350f416dd0c5c004cda75d23539bbb807d1aaa33e7c409
+MD5sum: 6b1d161d3fc9f586f9b36a7910e7f592
 
