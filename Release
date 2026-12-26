@@ -5,7 +5,15 @@ Codename: stable
 Architectures: iphoneos-arm
 Components: main
 Description: Packages for legacy iOS devices
+MD5Sum:
+ 7e10383f485bc85463823147594cd21d 471 Packages
+ f7ab302f8410c689388c5c9ebe36af5b 357 Packages.gz
+ 77935c7df468f8d0a81c2bb99cee1965 387 Packages.bz2
+SHA1:
+ e142d916bb4e809ca87bc222caa787595240764d 471 Packages
+ 8b42ecee3537fef16f314a39f09b64e18657f63b 357 Packages.gz
+ 90a31acae70ef9117e761277584ba04fc3763380 387 Packages.bz2
 SHA256:
- eca3857675f710a502d821545b0e0d15d3b50d314a07a3c087dfe26c80e47eef Packages
- 84c7d071724ff0e8dfebd6689ed0c1d87f7ab5dfe719ec14320191ce1b999546 Packages.gz
- 51b2cadcd2d91d1d7ed431e937ebccd24882b17b7c1e1e18310818c84273f185 Packages.bz2
+ eca3857675f710a502d821545b0e0d15d3b50d314a07a3c087dfe26c80e47eef 471 Packages
+ 7a54df96d68d7c8c77c3b735fe45dc1d14a93ed65aabbc5e5c02dbaf222c3638 357 Packages.gz
+ 51b2cadcd2d91d1d7ed431e937ebccd24882b17b7c1e1e18310818c84273f185 387 Packages.bz2
