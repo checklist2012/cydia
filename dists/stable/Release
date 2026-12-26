@@ -5,16 +5,16 @@ Codename: stable
 Architectures: iphoneos-arm
 Components: main
 Description: Packages for legacy iOS devices
-Date: Sat, 26 Dec 2026 19:43:11 GMT
+Date: Sat, 26 Dec 2026 19:56:35 GMT
 MD5Sum:
- 992e3bb7454ed5200efbd1a6d6392a01 3057 main/binary-iphoneos-arm/Packages
- 16e230b6b3acaf61458548b87697e70c 969 main/binary-iphoneos-arm/Packages.gz
- 4aaf563a445882c41fa4c03e76984588 1097 main/binary-iphoneos-arm/Packages.bz2
+ a3d292e4e940dd7b490068a8b3193224 3057 main/binary-iphoneos-arm/Packages
+ cb492275959cfeb04a27dd2614dc8008 973 main/binary-iphoneos-arm/Packages.gz
+ 5a2837478f62db0e24a8de39b30745f9 1098 main/binary-iphoneos-arm/Packages.bz2
 SHA1:
- 55442cb11444164884e0adb9a0fc2525e36a21d1 3057 main/binary-iphoneos-arm/Packages
- 4c7202b7fc420ac560ba9f5d90137287970d1a65 969 main/binary-iphoneos-arm/Packages.gz
- a30448ab93e91f54a42709a3ce883b9225ca1837 1097 main/binary-iphoneos-arm/Packages.bz2
+ 260b754810683fce9d595c6331006cae376036e5 3057 main/binary-iphoneos-arm/Packages
+ d70b71512169c1c6a39e071eddd1bef1ff6fbfb1 973 main/binary-iphoneos-arm/Packages.gz
+ b34c482a7192bc5bdd8b6b0a1d7dc3e55b8fc4e1 1098 main/binary-iphoneos-arm/Packages.bz2
 SHA256:
- 5677f04d69a0db7bd1ff9ea85504e190c229ebc52315a9def7147c70a30a40d2 3057 main/binary-iphoneos-arm/Packages
- ab740cc3a90be8ceefbaaea319219297aa23e649dcf9a75697deea3213e62bcf 969 main/binary-iphoneos-arm/Packages.gz
- 7fc41d1bc6a295a3b1665cec08019b98402933c9a206c81a706f8a78c086d1b4 1097 main/binary-iphoneos-arm/Packages.bz2
+ 117f384836275558897dbf04b7d7fd61e86537fcc3d3b7464af092420a1c99c1 3057 main/binary-iphoneos-arm/Packages
+ 1413d5cf60b9a09c249947fae3fde3f715fd3de9059456877d1889dda180cca7 973 main/binary-iphoneos-arm/Packages.gz
+ 461d6c2e83363d45f7a54775dff516e27957b6623735f703f466791610017372 1098 main/binary-iphoneos-arm/Packages.bz2

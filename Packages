@@ -1,15 +1,15 @@
 Package: ru.checklist2012.chistocloud
-Version: 1.16.2
+Version: 1.16.3
 Architecture: all
 Maintainer: sqmrak
 Depends: firmware (>= 7.0)
 Conflicts: ru.checklist2012.chistocloud.armv7
 Replaces: ru.checklist2012.chistocloud.armv7
-Filename: debs/chistocloud-v1.16.2-arm64.deb
-Size: 4268382
-MD5sum: b3cb0a7772c4a06f0de7367848bae8a4
-SHA1: 51c4d554b0296322481cdbaa20b7054c7a23319b
-SHA256: 08cb0f1a6e0d05e21a9269e9139c5d911e347d15d864a7feb955752d8b2d3b0b
+Filename: debs/chistocloud-v1.16.3-arm64.deb
+Size: 4268444
+MD5sum: 3cd18def3b8ee6f858b5f62b45bc2d04
+SHA1: 213021da3b4110610578e7d8b7bf2c54e54d592a
+SHA256: 473a1f3fa41bd30f3da97dd4ae8a75189f904b24f7378b559b230544fffc9ce6
 Section: Multimedia
 Priority: optional
 Description: Soundcloak client for jailbroken iOS 7.0+ (arm64)
@@ -19,17 +19,17 @@ Name: chistocloud (arm64)
 Depiction: https://checklist2012.github.io/cydia/depictions/chistocloud/index.html
 
 Package: ru.checklist2012.chistocloud.armv7
-Version: 1.16.2
+Version: 1.16.3
 Architecture: all
 Maintainer: sqmrak
 Depends: firmware (>= 5.0), firmware (<< 11.0)
 Conflicts: ru.checklist2012.chistocloud
 Replaces: ru.checklist2012.chistocloud
-Filename: debs/chistocloud-v1.16.2-armv7.deb
-Size: 3730460
-MD5sum: 98b694ab33d0f68ac76f3b2febf10f40
-SHA1: d70011f409f3593a6df21eb11eee58c036742e53
-SHA256: d66788b60d8b27bf8b2ffc40d25fcce8955742f9e71a1ad018f4d2c7f8eb85de
+Filename: debs/chistocloud-v1.16.3-armv7.deb
+Size: 3730516
+MD5sum: 66c3d6321af7fe6bae9715e00ffbf7c1
+SHA1: b95b2ffa6ba5bf5ef737ac8c63cc32c0462558dc
+SHA256: 11df7ec3c6e9f629ed99a2cccd359cbf539a34726dfba08c0e11cf5eae363f6a
 Section: Multimedia
 Priority: optional
 Description: Soundcloak client for jailbroken iOS 5.0+ (armv7)
