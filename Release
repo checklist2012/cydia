@@ -1,0 +1,11 @@
+Origin: checklist2012
+Label: Chisto Repo
+Suite: stable
+Codename: stable
+Architectures: all
+Components: main
+Description: Packages for legacy iOS devices
+SHA256:
+ 7ad8844e31c56e5ba0e3c735944f4da3762c561b58ede57874c84e4051566304 Packages
+ 57e8b2da17bf21a00fed77e287f51494ece65237dcd4ff19eb1d65df33f5eb14 Packages.gz
+ 26b32095f3c5dc7299922581873a39adac6ce805c16d2ef8322e6c474c23a30f Packages.bz2
