@@ -1,35 +1,35 @@
 Package: ru.checklist2012.chistocloud
-Version: 1.16.1
+Version: 1.16.2
 Architecture: all
 Maintainer: sqmrak
-Depends: firmware (>= 9.0)
+Depends: firmware (>= 7.0)
 Conflicts: ru.checklist2012.chistocloud.armv7
 Replaces: ru.checklist2012.chistocloud.armv7
-Filename: debs/chistocloud-v1.16.1-arm64.deb
-Size: 4268440
-MD5sum: cacb88d7782c823603278a5f3e1ffe49
-SHA1: 7808396387ed18014bbfa492e5b8a1ecfe9ffad1
-SHA256: 1b8d8091ae7a81e8af51f37e1e0bb68e2db93a6a27b7989b8e6abcaedf167bda
+Filename: debs/chistocloud-v1.16.2-arm64.deb
+Size: 4268382
+MD5sum: b3cb0a7772c4a06f0de7367848bae8a4
+SHA1: 51c4d554b0296322481cdbaa20b7054c7a23319b
+SHA256: 08cb0f1a6e0d05e21a9269e9139c5d911e347d15d864a7feb955752d8b2d3b0b
 Section: Multimedia
 Priority: optional
-Description: Soundcloak client for jailbroken iOS 9.0+ (arm64)
+Description: Soundcloak client for jailbroken iOS 7.0+ (arm64)
 Author: sqmrak, checklist2012
 License: GPL-3.0-only
 Name: chistocloud (arm64)
 Depiction: https://checklist2012.github.io/cydia/depictions/chistocloud/index.html
 
 Package: ru.checklist2012.chistocloud.armv7
-Version: 1.16.1
+Version: 1.16.2
 Architecture: all
 Maintainer: sqmrak
 Depends: firmware (>= 5.0), firmware (<< 11.0)
 Conflicts: ru.checklist2012.chistocloud
 Replaces: ru.checklist2012.chistocloud
-Filename: debs/chistocloud-v1.16.1-armv7.deb
+Filename: debs/chistocloud-v1.16.2-armv7.deb
 Size: 3730460
-MD5sum: d3823118e42c7b61338f710591780076
-SHA1: d95f2612682b0103e4b5b260f27cd1b6d501d73e
-SHA256: 50a2e83866864b7b183b12bcd1f41a655859507acf374c51acfb5b27287e0df7
+MD5sum: 98b694ab33d0f68ac76f3b2febf10f40
+SHA1: d70011f409f3593a6df21eb11eee58c036742e53
+SHA256: d66788b60d8b27bf8b2ffc40d25fcce8955742f9e71a1ad018f4d2c7f8eb85de
 Section: Multimedia
 Priority: optional
 Description: Soundcloak client for jailbroken iOS 5.0+ (armv7)
@@ -39,17 +39,17 @@ Name: chistocloud (armv7)
 Depiction: https://checklist2012.github.io/cydia/depictions/chistocloud/index.html
 
 Package: ru.checklist2012.chistonet
-Version: 1.06
+Version: 1.07
 Architecture: all
 Maintainer: sqmrak
 Depends: firmware (>= 7.0)
 Conflicts: ru.checklist2012.chistonet.armv7, com.sqmrak.yozora, com.sqmrak.yozora.armv7
 Replaces: ru.checklist2012.chistonet.armv7, com.sqmrak.yozora, com.sqmrak.yozora.armv7
-Filename: debs/Chistonet-v1.06-arm64.deb
-Size: 62190430
-MD5sum: 7083f399dc27024027a843c242e488b1
-SHA1: b08ea224dc9346279f9344a96c8ce7dae0f1146e
-SHA256: edaa3442e80ac79f9ddaf88a480d708ec977dacac63fc5746ab334892fcf1cad
+Filename: debs/Chistonet-v1.07-arm64.deb
+Size: 62189000
+MD5sum: 0f5eeba9b9e686b72b7d862b5647cd5f
+SHA1: c806fda35b4224d46279bb72effb2b33bdcdd026
+SHA256: 6166a80e8f8b0c0360d2270444919947c7bf421688d7f2772ffc16234d89e680
 Section: Networking
 Priority: optional
 Description: web browser with an own webkit engine for jailbroken iOS 7 and later, 64-bit devices (arm64)
@@ -59,17 +59,17 @@ Name: chistonet (arm64)
 Depiction: https://checklist2012.github.io/cydia/depictions/chistonet/index.html
 
 Package: ru.checklist2012.chistonet.armv7
-Version: 1.06
+Version: 1.07
 Architecture: all
 Maintainer: sqmrak
 Depends: firmware (>= 5.0), firmware (<< 11.0)
 Conflicts: ru.checklist2012.chistonet, com.sqmrak.yozora, com.sqmrak.yozora.armv7
 Replaces: ru.checklist2012.chistonet, com.sqmrak.yozora, com.sqmrak.yozora.armv7
-Filename: debs/Chistonet-v1.06-armv7.deb
-Size: 57331362
-MD5sum: 66a694514bea2ffae07d85193dd86f89
-SHA1: 8933a15b482962f81ba817cfa7e1ff418391cf1c
-SHA256: 69f1e17c273b5e4452101186ee57cb05c676d2ca4f4c3bf7b3e328f59e33d3eb
+Filename: debs/Chistonet-v1.07-armv7.deb
+Size: 57331350
+MD5sum: 8ea246a2900425412399b7800e7867eb
+SHA1: 0e40c4009d533e86d8c93e5e09d106cb70832fad
+SHA256: 96ef3acd82feb8cddcbf6b15ee5967f9c2649c921f0cce9b5f25f4abecbe4867
 Section: Networking
 Priority: optional
 Description: web browser with an own webkit engine for jailbroken iOS 5 to 10, 32-bit devices and 64-bit ones up to iOS 10 (armv7)
