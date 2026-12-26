@@ -6,6 +6,6 @@ Architectures: all
 Components: main
 Description: Packages for legacy iOS devices
 SHA256:
- 7ad8844e31c56e5ba0e3c735944f4da3762c561b58ede57874c84e4051566304 Packages
- 57e8b2da17bf21a00fed77e287f51494ece65237dcd4ff19eb1d65df33f5eb14 Packages.gz
- 26b32095f3c5dc7299922581873a39adac6ce805c16d2ef8322e6c474c23a30f Packages.bz2
+ 345117783de02a15b35bad96f46494915c5f703ec3a2f48a7d6a8af8dd32b146 Packages
+ 64b191ed4f006e4aa9f01557e68be8ed304ecac5a681629937a95cd76bf24c72 Packages.gz
+ 08a269c6be3ea69e1251c2399b7556f40ada06d7fe8242191edc6ea2ba6bf0bc Packages.bz2
