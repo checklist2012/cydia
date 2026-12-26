@@ -1,0 +1,11 @@
+Origin: checklist2012
+Label: Chisto Repo
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm
+Components: main
+Description: Packages for legacy iOS devices
+SHA256:
+ d41105ef02c8ae0fab48a607b8e3e631648d12193a19229a5e386233b2346236 main/binary-iphoneos-arm/Packages
+ c8da22e18fbaba7b399b316769db4228c888fb3630590dba18d154839f18a854 main/binary-iphoneos-arm/Packages.gz
+ 4eb4e84a55a1c26dd68f10223f31bbbee6da09b4e9b0183a654b0e3aafce8131 main/binary-iphoneos-arm/Packages.bz2
