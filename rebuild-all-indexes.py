@@ -16,6 +16,7 @@ raw = subprocess.check_output([
 
 for package in (
     "ru.checklist2012.chistocloud",
+    "ru.checklist2012.chistocloud.armv7",
     "ru.checklist2012.chistonet",
     "ru.checklist2012.chistonet.armv7",
 ):
@@ -57,4 +58,4 @@ for label, algo in (
 release.write_text("\n".join(lines) + "\n")
 (root / ".nojekyll").touch()
 
-print("OK: all three packages indexed")
+print("OK: all four packages indexed")
