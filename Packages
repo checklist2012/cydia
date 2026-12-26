@@ -1,13 +1,13 @@
 Package: ru.checklist2012.chistocloud
-Version: 1.1.9
+Version: 1.16
 Architecture: all
 Maintainer: sqmrak
 Depends: firmware (>= 5.0)
-Filename: debs/chistocloud-v1.1.9.deb
-Size: 6143720
-MD5sum: 6b1d161d3fc9f586f9b36a7910e7f592
-SHA1: 06713c255824deddb0be23911e5888878a30056b
-SHA256: c97575b7bdaefd9695350f416dd0c5c004cda75d23539bbb807d1aaa33e7c409
+Filename: debs/chistocloud-v1.16.deb
+Size: 6153518
+MD5sum: 9d271c9ff5c811ec7c1da94fd8d58c49
+SHA1: b66e0d7d6c697974218e96fca53ae3c91417f0e9
+SHA256: 2c1932c63afe9ae2737c2b4f5f58fdefe8947a86e9766f0d7a0eef466834e12b
 Section: Multimedia
 Priority: optional
 Description: Soundcloak client for jailbroken iOS 5+ (armv7 + arm64)
